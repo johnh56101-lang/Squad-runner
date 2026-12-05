@@ -1,1 +1,16 @@
-
+{
+  "name": "webxr-multiplayer-relay",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Room-based WebSocket relay for the WebXR game",
+  "main": "relay.js",
+  "scripts": {
+    "start": "node relay.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
